@@ -1,0 +1,7 @@
+module "app_{{SERVICE_NAME}}" {
+  source       = "../../modules/app_service"
+  name         = "{{SERVICE_NAME}}"
+  environment  = "{{ENVIRONMENT}}"
+  location     = "{{REGION}}"
+  sku          = "{{SKU}}"
+}
